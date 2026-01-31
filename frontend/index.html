@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Platform — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand">QuizFlow</h1>
+    <nav>
+      <a href="quiz.html">Take Quiz</a>
+      <a href="profile.html">My Profile</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Fast. Clean. Fun quizzes.</h2>
+      <p>Create an account to start learning with instant feedback.</p>
+
+      <div class="card auth-card">
+        
+        <!-- REGISTER FORM -->
+        <div class="auth-col" id="registerBox">
+          <h3>Create Account</h3>
+          <input id="regName" placeholder="Full name" />
+          <input id="regEmail" placeholder="Email" />
+          <input id="regPassword" placeholder="Password" type="password" />
+          <button id="btnRegister">Register</button>
+          <p class="muted switch-text">
+            Already a user? 
+            <span id="showLogin" class="link">Login here</span>
+          </p>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <div class="auth-col" id="loginBox" style="display:none;">
+          <h3>Welcome Back</h3>
+          <input id="loginEmail" placeholder="Email" />
+          <input id="loginPassword" placeholder="Password" type="password" />
+          <button id="btnLogin">Login</button>
+          <p class="muted switch-text">
+            New here? 
+            <span id="showRegister" class="link">Create account</span>
+          </p>
+        </div>
+
+      </div>
+
+      <p id="msg" class="muted"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with ❤️ — Minimal demo project</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+
+  <!-- Toggle Script -->
+  <script>
+    const showLogin = document.getElementById("showLogin");
+    const showRegister = document.getElementById("showRegister");
+    const loginBox = document.getElementById("loginBox");
+    const registerBox = document.getElementById("registerBox");
+
+    showLogin.onclick = () => {
+      registerBox.style.display = "none";
+      loginBox.style.display = "flex";
+    };
+
+    showRegister.onclick = () => {
+      loginBox.style.display = "none";
+      registerBox.style.display = "flex";
+    };
+  </script>
+</body>
+</html>

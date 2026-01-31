@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — QuizFlow</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand">QuizFlow</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="quiz.html">Take Quiz</a>
+      <a href="profile.html">My Profile</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h2>Admin — Add Question</h2>
+      <input id="qText" placeholder="Question text" />
+      <input id="opt0" placeholder="Option 1" />
+      <input id="opt1" placeholder="Option 2" />
+      <input id="opt2" placeholder="Option 3" />
+      <input id="opt3" placeholder="Option 4" />
+      <label>Correct option:
+        <select id="correctIndex">
+          <option value="0">1</option>
+          <option value="1">2</option>
+          <option value="2">3</option>
+          <option value="3">4</option>
+        </select>
+      </label>
+      <button id="btnAdd">Add Question</button>
+      <p id="admMsg" class="muted"></p>
+    </div>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
